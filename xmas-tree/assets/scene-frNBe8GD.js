@@ -1,4 +1,4 @@
-import{r as Rn}from"./index-mMaAU9o4.js";/**
+import{r as Rn}from"./index-BfJmgdgY.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT

@@ -10,7 +10,7 @@
 安卓安装包里的网页版，已导出为纯静态页面，手机浏览器直接打开即可玩，无需安装。
 
 - 在线访问：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/
-- 手机版 1.7 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-1.7.apk
+- 手机版 1.8 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-1.8.apk
 - 旧版 1.3 仍保留
 
 ### 分享（送礼 / 收礼，端到端加密）
@@ -19,6 +19,12 @@
 - 收礼：扫码打开 `?share=<id>#k=<密钥>`，页面自动解密显示；只能浏览、点开礼盒听语音，没有编辑入口。
 - 仓库里只有密文（`m.bin` / `p-*.bin` / `v.bin`）和一个不含内容的索引；密钥在链接 `#` 后，不发送给服务器。
 - 上传 token 不写进代码：第一次分享时在 App 里粘贴一次，只保存在本机 localStorage；建议只授权 `MossyJom-share` 的 Contents 读写。
+
+### 1.8 更新
+
+**礼物按纸条计数**：所有礼盒视作同一堆，未写纸条时只显示「还空着的礼物盒」；每写一张纸条才多一份礼物（第 1 份、第 2 份…），不再按盒子编号。
+
+**麦克风调度修复**：APK 新增 `AndroidMedia` 接口，录音前主动申请系统麦克风权限；圣诞布置里加「检测麦克风」，会显示 getUserMedia / MediaRecorder / 权限状态与失败原因。
 
 ### 1.7 更新
 
