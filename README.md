@@ -5,17 +5,23 @@
 - 在线访问：https://llflqwq1101-oss.github.io/MossyJom/
 - 页面文件：`index.html`（单文件，无外部依赖）
 
-## 极光圣诞树（网页版 + 手机版 2.6）
+## 极光圣诞树（网页版 + 手机版 2.7）
 
 安卓安装包里的网页版，已导出为纯静态页面，手机浏览器直接打开即可玩，无需安装。
 
 - 在线访问：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/
-- 手机版 2.6 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.6.apk
+- 手机版 2.7 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.7.apk
 
 ### 分享（送礼 / 收礼，端到端加密）
 
 - 送礼：「圣诞布置 → 分享二维码 → 生成分享二维码」：把祝福语、礼物纸条、相册照片、语音祝福用随机密钥加密后上传到独立仓库 `MossyJom-share`，再生成二维码。
 - 收礼：扫码打开 `?share=<id>#k=<密钥>`，页面自动解密显示；只能浏览、点开礼盒听语音，没有编辑入口。
+
+### 2.7 更新
+
+**上传卡住修复**：IndexedDB 拆成照片库与语音库，避免版本升级被阻塞导致上传永久等待；数据库操作加 8 秒超时，上传不会卡死。
+
+**上传判断放宽**：不再因为 MIME 或解码失败直接丢照片，先展示再提示。
 
 ### 2.6 更新
 
