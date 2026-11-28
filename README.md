@@ -10,12 +10,18 @@
 安卓安装包里的网页版，已导出为纯静态页面，手机浏览器直接打开即可玩，无需安装。
 
 - 在线访问：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/
-- 手机版 2.5 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.5.apk
+- 手机版 2.6 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.6.apk
 
 ### 分享（送礼 / 收礼，端到端加密）
 
 - 送礼：「圣诞布置 → 分享二维码 → 生成分享二维码」：把祝福语、礼物纸条、相册照片、语音祝福用随机密钥加密后上传到独立仓库 `MossyJom-share`，再生成二维码。
 - 收礼：扫码打开 `?share=<id>#k=<密钥>`，页面自动解密显示；只能浏览、点开礼盒听语音，没有编辑入口。
+
+### 2.6 更新
+
+**分享同步照片**：分享包合并内存里刚上传的照片；收礼端正确应用已删除的默认照片（之前忽略了 removed，所以总显示默认相册）。
+
+**软件端上传修复**：文件选择框改为视觉隐藏（旧 WebView 不接受 hidden input）、图片可用性检测去掉 image.decode（旧内核不支持），上传失败会给出提示。
 
 ### 2.5 更新
 
