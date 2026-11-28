@@ -10,7 +10,7 @@
 安卓安装包里的网页版，已导出为纯静态页面，手机浏览器直接打开即可玩，无需安装。
 
 - 在线访问：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/
-- 手机版 2.0 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.0.apk
+- 手机版 2.1 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.1.apk
 - 旧版 1.3 仍保留
 
 ### 分享（送礼 / 收礼，端到端加密）
@@ -19,6 +19,10 @@
 - 收礼：扫码打开 `?share=<id>#k=<密钥>`，页面自动解密显示；只能浏览、点开礼盒听语音，没有编辑入口。
 - 仓库里只有密文（`m.bin` / `p-*.bin` / `v.bin`）和一个不含内容的索引；密钥在链接 `#` 后，不发送给服务器。
 - 上传 token 不写进代码：第一次分享时在 App 里粘贴一次，只保存在本机 localStorage；建议只授权 `MossyJom-share` 的 Contents 读写。
+
+### 2.1 更新
+
+**两段独立语音**：圣诞布置 → 语音祝福里可以分别录「圣诞树界面语音」和「开箱语音」；树界面按钮播第一段，打开礼盒看见纸条时播第二段（只放大开箱界面不出声）。分享时两段语音都会加密上传。
 
 ### 2.0 更新
 
