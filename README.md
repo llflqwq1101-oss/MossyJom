@@ -11,7 +11,6 @@
 
 - 在线访问：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/
 - 手机版 2.2 下载：https://llflqwq1101-oss.github.io/MossyJom/xmas-tree/aurora-tree-2.2.apk
-- 旧版 1.3 仍保留
 
 ### 分享（送礼 / 收礼，端到端加密）
 
